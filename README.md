@@ -8,7 +8,7 @@ The application supports full CRUD operations and is containerized using **Docke
 ## 🚀 Live Application
 
 Deployed URL:  
-https://YOUR-AZURE-APP-NAME.azurewebsites.net
+
 
 ---
 
