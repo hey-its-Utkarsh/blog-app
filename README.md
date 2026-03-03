@@ -7,8 +7,7 @@ The application supports full CRUD operations and is containerized using **Docke
 
 ## 🚀 Live Application
 
-Deployed URL:  
-
+Deployed URL:https://blog-app-mod2-c5b3c6feadfrhwg5.centralindia-01.azurewebsites.net/
 
 ---
 
